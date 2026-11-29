@@ -12,6 +12,11 @@ simulator code is hosted on the same website (has the same origin).  Your code c
 elements and get information about each element (like the voltage of each node, and the current of two-terminal elements),
 and set the voltage of external voltage nodes.
 <p>
+Code that needs more than this interface (for example an agent driving the editor) can get the
+internal app object as <code>window.__app</code> by loading the simulator with <code>?agent</code>
+in the URL, or by setting <code>window.CIRCUITJS_AGENT = true</code> before the simulator's script runs.
+The app object is not a stable interface and can change between versions.
+<p>
 <button onclick="sim.setSimRunning(true)">Start</button>
 <button onclick="sim.setSimRunning(false)">Stop</button>
 <button onclick="sim.setMaxTimeStep(sim.getMaxTimeStep()*2)">Double Timestep</button>
